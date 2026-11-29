@@ -1,41 +1,34 @@
-# LinguaFly · linguaflynew2
+# linguaflynew2
 
-Nueva base de la plataforma LinguaFly con Next.js y Cloudflare Workers mediante OpenNext.
+Este repositorio contiene una página web genérica de prueba creada para **linguafly6-ui**.  
 
-## Arquitectura y destino
+## Estructura del proyecto
 
-- Repositorio: `linguafly6-ui/linguaflynew2`.
-- Worker de destino existente: `linguaflyapp1` (no crear un Worker nuevo).
-- Framework: Next.js App Router + OpenNext para Cloudflare.
-- Sitio: `https://linguafly.app`.
+- `public/`
+  - `index.html` – Página principal con un ejemplo de botón y script.
+  - `css/style.css` – Estilos básicos para la página.
+  - `js/app.js` – JavaScript de ejemplo que muestra la hora al pulsar un botón.
+- `README.md` – Este archivo.
 
-## Recursos Cloudflare referenciados
+## Cómo probar la página
 
-- `DB`: D1 `blog`.
-- `COURSE_DB`: D1 `linguafly-learning`.
-- `LINGUAFLY_MEDIA`: R2 `linguafly-media`.
-- `AI`: Workers AI.
-- `IMAGES`: Cloudflare Images.
-- `WORKER_SELF_REFERENCE`: servicio `linguaflyapp1`.
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/linguafly6-ui/linguaflynew2.git
+   cd linguaflynew2
+   ```
+2. Abre `public/index.html` directamente en el navegador o sirve la carpeta con un servidor estático (por ejemplo, usando **http‑server**):
+   ```bash
+   npm install -g http-server
+   cd public
+   http-server -p 8080
+   ```
+   Luego visita `http://localhost:8080`.
 
-Los secretos existentes no se guardan en este repositorio ni deben sobrescribirse desde esta configuración.
+## Contribuciones
 
-## Desarrollo local
+Si deseas añadir más funcionalidades (por ejemplo, un framework, una API, etc.), abre un *pull request* o crea una *issue* describiendo los cambios.
 
-```bash
-npm install
-npm run dev
-```
+---
 
-## Estado
-
-- [x] Repositorio y esqueleto Next.js App Router.
-- [x] Configuración inicial OpenNext/Wrangler dirigida al Worker existente `linguaflyapp1`.
-- [x] Referencias a D1 de blog y aprendizaje y R2 de medios.
-- [ ] Validar dependencias y build en CI.
-- [ ] Validar compatibilidad de bindings con el Worker existente.
-- [ ] Completar y probar rutas de blog y academia.
-- [ ] Implementar autenticación y progreso del alumno mediante la integración existente.
-- [ ] Revisar SEO, accesibilidad y despliegue.
-
-**Seguridad:** no se ejecutan migraciones, escrituras en D1 ni despliegues de producción como parte de esta preparación.
+*Generated automatically by an AI assistant.*
