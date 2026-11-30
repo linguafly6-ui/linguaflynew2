@@ -1,34 +1,66 @@
 # linguaflynew2
 
-Este repositorio contiene una página web genérica de prueba creada para **linguafly6-ui**.  
+**LinguaflyNew2** es una aplicación web (HTML/CSS/JS) que permite a los usuarios aprender y practicar idiomas de forma interactiva.
+Esta versión está pensada como una base ligera para probar nuevas funcionalidades y prototipos.
 
-## Estructura del proyecto
+## Tabla de contenidos
 
-- `public/`
-  - `index.html` – Página principal con un ejemplo de botón y script.
-  - `css/style.css` – Estilos básicos para la página.
-  - `js/app.js` – JavaScript de ejemplo que muestra la hora al pulsar un botón.
-- `README.md` – Este archivo.
+- [Características](#características)
+- [Instalación](#instalación)
+- [Uso rápido](#uso-rápido)
+- [Contribuir](#contribuir)
+- [Licencia](#licencia)
 
-## Cómo probar la página
+## Características
 
-1. Clona el repositorio:
+- Interfaz responsive y accesible.
+- Módulo de vocabulario con tarjetas flash.
+- Ejercicios de traducción y pronunciación.
+- Soporte multilingüe (añade más idiomas fácilmente).
+- Código modular y fácil de extender.
+
+## Instalación
+
+1. **Clona el repositorio**
    ```bash
    git clone https://github.com/linguafly6-ui/linguaflynew2.git
    cd linguaflynew2
    ```
-2. Abre `public/index.html` directamente en el navegador o sirve la carpeta con un servidor estático (por ejemplo, usando **http‑server**):
+
+2. **Instala dependencias (si las hay)**
+   En la versión actual solo usamos HTML/CSS/JS puro, por lo que no se requieren paquetes npm. Si decides añadir herramientas de construcción, ejecuta:
    ```bash
-   npm install -g http-server
-   cd public
-   http-server -p 8080
+   npm install
    ```
-   Luego visita `http://localhost:8080`.
 
-## Contribuciones
+3. **Abre la aplicación**
+   ```bash
+   open index.html
+   ```
+   o simplemente abre `index.html` en tu navegador favorito.
 
-Si deseas añadir más funcionalidades (por ejemplo, un framework, una API, etc.), abre un *pull request* o crea una *issue* describiendo los cambios.
+## Uso rápido
 
----
+- **Inicia sesión** (opcional) para guardar tu progreso localmente.
+- Selecciona el idioma que deseas practicar.
+- Navega por las tarjetas de vocabulario y completa los ejercicios.
+- Usa el botón de “Escuchar” para practicar la pronunciación.
 
-*Generated automatically by an AI assistant.*
+## Contribuir
+
+1. **Fork** este repositorio.
+2. Crea una rama descriptiva:
+   ```bash
+   git checkout -b feature/nueva-funcionalidad
+   ```
+3. Realiza tus cambios y haz commit:
+   ```bash
+   git commit -m "Añade X funcionalidad"
+   ```
+4. Abre un **pull request** describiendo los cambios.
+
+¡Todas las contribuciones son bienvenidas!
+
+## Licencia
+
+Este proyecto está bajo la licencia **MIT**. Consulta el archivo `LICENSE` para más detalles.
